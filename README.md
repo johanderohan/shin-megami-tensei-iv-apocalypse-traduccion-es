@@ -8,6 +8,8 @@ La primera opción es el parche **LayeredFS**; también hay un **XDELTA** altern
 
 ## Estado
 
+Versión **1.4**: **corrige el cuelgue al empezar el primer combate en consola.** En los menús de respuesta el juego cuenta las opciones por los saltos de línea, y la traducción había perdido el último salto en 8.377 mensajes. En la pregunta del tutorial de combate contaba una opción en lugar de dos y leía una dirección nula: la consola se colgaba y Azahar lo pasaba por alto. También corrige la «í», que en varios tamaños de letra se veía como una «i» normal (por ejemplo, «Sí»). Hay que volver a descargar el parche del juego base (LayeredFS o XDELTA). El DLC no cambia.
+
 Versión **1.3**: segundo parche del DLC para quien descifre el CIA con Batch CIA 3DS Decryptor. La traducción no cambia.
 
 Versión **1.2**: el parche del DLC pasa a aplicarse al CIA «piratelegit» del DLC USA, con el ticket correcto. La traducción es la misma de la 1.1 y el juego base no cambia.
@@ -33,7 +35,7 @@ Los vídeos mantienen ambos ojos del 3D. El audio se conserva como PCM con muest
 
 Se han comprobado la reinserción de todo el corpus, los controles, los tamaños de las tablas, el parche del ejecutable y los glifos. Los 53 subtítulos se han revisado después de decodificar los vídeos generados, y se han contrastado sus fotogramas y el audio con las fuentes.
 
-La prueba jugable en **Azahar 2126.0** cubre el arranque, menús iniciales, introducción y primeros diálogos. **La revisión de una partida completa y la prueba en consola física siguen pendientes.** No se certifican todas las ventanas ni elecciones; para el contenido descargable, consulta su sección.
+La prueba jugable en **Azahar 2126.0** cubre el prólogo completo hasta el primer combate (Kinshicho, parque Kinshi) y el tutorial de combate, con el emulador configurado como 3DS original y deteniéndose ante cualquier acceso a memoria no válido, que en consola cuelga el juego y Azahar suele dejar pasar. Así se reprodujo el cuelgue de la 1.3 y se comprobó la corrección, con el parche LayeredFS y con la ROM del XDELTA. **La revisión de una partida completa y la prueba en consola física siguen pendientes.** No se certifican todas las ventanas ni elecciones; para el contenido descargable, consulta su sección.
 
 Se conservan logotipos, rótulos grandes, botones gráficos como Back/OK y algunas cartelas ambientales en su idioma original. En el epílogo, los mensajes del móvil llevan traducción como subtítulos y conservan su gráfico original. Las voces siguen en inglés.
 
@@ -41,18 +43,18 @@ La traducción y la revisión editorial se han realizado con asistencia de model
 
 ## Descarga
 
-1. **LayeredFS — primera opción:** [shinivapoc-es-v1.0.zip](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.0/shinivapoc-es-v1.0.zip), para Luma3DS o Azahar.
-2. **XDELTA — alternativa:** [shinivapoc-rom-es-v1.0.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.0/shinivapoc-rom-es-v1.0.xdelta), para crear una ROM `.3ds` ya traducida.
+1. **LayeredFS — primera opción:** [shinivapoc-es-v1.4.zip](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.4/shinivapoc-es-v1.4.zip), para Luma3DS o Azahar.
+2. **XDELTA — alternativa:** [shinivapoc-rom-es-v1.4.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.4/shinivapoc-rom-es-v1.4.xdelta), para crear una ROM `.3ds` ya traducida.
 
 Ambos contienen la misma traducción. Elige uno de los dos métodos.
 
-3. **DLC — opcional, aparte:** un parche según cómo descifres el CIA del DLC: [shinivapoc-dlc-es-v1.3-godmode9.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.3/shinivapoc-dlc-es-v1.3-godmode9.xdelta) (GodMode9) o [shinivapoc-dlc-es-v1.3-batch.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.3/shinivapoc-dlc-es-v1.3-batch.xdelta) (Batch CIA 3DS Decryptor). Los dos crean el mismo CIA del contenido descargable USA ya traducido. Se usa **junto con** el parche del juego base (opción 1 o 2). Instrucciones en [Contenido descargable (DLC)](#contenido-descargable-dlc).
+3. **DLC — opcional, aparte:** un parche según cómo descifres el CIA del DLC: [shinivapoc-dlc-es-v1.3-godmode9.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.4/shinivapoc-dlc-es-v1.3-godmode9.xdelta) (GodMode9) o [shinivapoc-dlc-es-v1.3-batch.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.4/shinivapoc-dlc-es-v1.3-batch.xdelta) (Batch CIA 3DS Decryptor). Los dos crean el mismo CIA del contenido descargable USA ya traducido. Se usa **junto con** el parche del juego base (opción 1 o 2). Instrucciones en [Contenido descargable (DLC)](#contenido-descargable-dlc).
 
 SHA-256 de los XDELTA del DLC: GodMode9 `03cbd9bd83d16e070273c1124367f17e04c741ba355d682f59eb3ca55cbbd0a3`; Batch CIA 3DS Decryptor `691d3ad364e511ff53e5204fc377d7cff2aa756650d1fd05a26a1404c9f1f065`.
 
-SHA-256 del ZIP: `e3343dd54e294e1546197a419f313b4775a6a7c59b9f0a3e0c0e5b2ff6c9464b`.
+SHA-256 del ZIP: `34eb03de76407fe7035476ddac51fcf3b1eff3429461234ba8e72a0088955131`.
 
-SHA-256 del XDELTA: `3b747c694c261202262a95a8c9c6d408acf745aea5eb0241ac7d076d5db23bac`.
+SHA-256 del XDELTA: `0949c47c5f525fe2b32d536f2959a9de29bf5e1e5a1f1db7c80e259bb66ececc`.
 
 ## Versión necesaria
 
@@ -90,10 +92,10 @@ Para LayeredFS, ambas partes, `romfs` y `code.ips`, son necesarias. Retira prime
 2. Aplica el `.xdelta` sobre esa ROM limpia con [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) o con:
 
 ```sh
-xdelta3 -d -s "Shin Megami Tensei IV - Apocalypse (USA).3ds" shinivapoc-rom-es-v1.0.xdelta "Shin Megami Tensei IV - Apocalypse (ES).3ds"
+xdelta3 -d -s "Shin Megami Tensei IV - Apocalypse (USA).3ds" shinivapoc-rom-es-v1.4.xdelta "Shin Megami Tensei IV - Apocalypse (ES).3ds"
 ```
 
-3. La ROM resultante ocupa **2.147.483.648 bytes** y su SHA-256 debe ser `693c83482860653ba204a65d03fd454bef788676970c9d3afb408ed33e1b066f`.
+3. La ROM resultante ocupa **2.147.483.648 bytes** y su SHA-256 debe ser `28eb7999545d2986cd300fb6383d4a434c1dcde37617ed7a8ac91f42ef32d327`.
 4. Abre el resultado en Azahar con la carpeta de mods del juego vacía. La traducción ya está integrada: no añadas el ZIP ni un `code.ips` externo.
 
 El XDELTA se ha reaplicado a la ROM original y se ha comparado byte a byte con la imagen reconstruida. Se ha probado su arranque, introducción y retorno al diálogo sin LayeredFS. Se mantienen los límites de revisión de partida y hardware indicados arriba.
