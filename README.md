@@ -8,6 +8,8 @@ La primera opción es el parche **LayeredFS**; también hay un **XDELTA** altern
 
 ## Estado
 
+Versión **1.5**: **corrige las letras que desaparecían en barras, misiones y listas.** En la barra del compañero, la de información, los títulos y tareas de misión, las listas de personajes y los nombres resaltados en los diálogos, cada tilde, ñ, ¡ o ¿ se comía la letra siguiente («¡No me creo…» salía «o me creo…»): esas pantallas leían el carácter como el primer byte de uno japonés. Ahora usan códigos que se leen bien en todas las pantallas, con el mismo dibujo. También se pulen frases demasiado literales y se unen 264 palabras que quedaban solas en una línea, como en el discurso de Masakado de la ruta de la paz. Hay que volver a descargar el parche del juego base (LayeredFS o XDELTA) y, si usas el DLC, también el del DLC.
+
 Versión **1.4**: **corrige el cuelgue al empezar el primer combate en consola.** En los menús de respuesta el juego cuenta las opciones por los saltos de línea, y la traducción había perdido el último salto en 8.377 mensajes. En la pregunta del tutorial de combate contaba una opción en lugar de dos y leía una dirección nula: la consola se colgaba y Azahar lo pasaba por alto. También corrige la «í», que en varios tamaños de letra se veía como una «i» normal (por ejemplo, «Sí»). Hay que volver a descargar el parche del juego base (LayeredFS o XDELTA). El DLC no cambia.
 
 Versión **1.3**: segundo parche del DLC para quien descifre el CIA con Batch CIA 3DS Decryptor. La traducción no cambia.
@@ -35,7 +37,7 @@ Los vídeos mantienen ambos ojos del 3D. El audio se conserva como PCM con muest
 
 Se han comprobado la reinserción de todo el corpus, los controles, los tamaños de las tablas, el parche del ejecutable y los glifos. Los 53 subtítulos se han revisado después de decodificar los vídeos generados, y se han contrastado sus fotogramas y el audio con las fuentes.
 
-La prueba jugable en **Azahar 2126.0** cubre el prólogo completo hasta el primer combate (Kinshicho, parque Kinshi) y el tutorial de combate, con el emulador configurado como 3DS original y deteniéndose ante cualquier acceso a memoria no válido, que en consola cuelga el juego y Azahar suele dejar pasar. Así se reprodujo el cuelgue de la 1.3 y se comprobó la corrección, con el parche LayeredFS y con la ROM del XDELTA. **La revisión de una partida completa y la prueba en consola física siguen pendientes.** No se certifican todas las ventanas ni elecciones; para el contenido descargable, consulta su sección.
+La prueba jugable en **Azahar 2126.0** cubre el prólogo completo hasta el primer combate (Kinshicho, parque Kinshi) y el tutorial de combate, con el emulador configurado como 3DS original y deteniéndose ante cualquier acceso a memoria no válido, que en consola cuelga el juego y Azahar suele dejar pasar. Así se reprodujo el cuelgue de la 1.3 y se comprobó la corrección, con el parche LayeredFS y con la ROM del XDELTA. Para la 1.5 se ha repetido esa prueba y se ha comprobado que una tarea de misión con todas las tildes se ve completa (con la 1.4 perdía letras); la barra del compañero, la de información y la escena de Masakado no se han visto en pantalla. **La revisión de una partida completa y la prueba en consola física siguen pendientes.** No se certifican todas las ventanas ni elecciones; para el contenido descargable, consulta su sección.
 
 Se conservan logotipos, rótulos grandes, botones gráficos como Back/OK y algunas cartelas ambientales en su idioma original. En el epílogo, los mensajes del móvil llevan traducción como subtítulos y conservan su gráfico original. Las voces siguen en inglés.
 
@@ -43,18 +45,18 @@ La traducción y la revisión editorial se han realizado con asistencia de model
 
 ## Descarga
 
-1. **LayeredFS — primera opción:** [shinivapoc-es-v1.4.zip](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.4/shinivapoc-es-v1.4.zip), para Luma3DS o Azahar.
-2. **XDELTA — alternativa:** [shinivapoc-rom-es-v1.4.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.4/shinivapoc-rom-es-v1.4.xdelta), para crear una ROM `.3ds` ya traducida.
+1. **LayeredFS — primera opción:** [shinivapoc-es-v1.5.zip](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.5/shinivapoc-es-v1.5.zip), para Luma3DS o Azahar.
+2. **XDELTA — alternativa:** [shinivapoc-rom-es-v1.5.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.5/shinivapoc-rom-es-v1.5.xdelta), para crear una ROM `.3ds` ya traducida.
 
 Ambos contienen la misma traducción. Elige uno de los dos métodos.
 
-3. **DLC — opcional, aparte:** un parche según cómo descifres el CIA del DLC: [shinivapoc-dlc-es-v1.3-godmode9.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.4/shinivapoc-dlc-es-v1.3-godmode9.xdelta) (GodMode9) o [shinivapoc-dlc-es-v1.3-batch.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.4/shinivapoc-dlc-es-v1.3-batch.xdelta) (Batch CIA 3DS Decryptor). Los dos crean el mismo CIA del contenido descargable USA ya traducido. Se usa **junto con** el parche del juego base (opción 1 o 2). Instrucciones en [Contenido descargable (DLC)](#contenido-descargable-dlc).
+3. **DLC — opcional, aparte:** un parche según cómo descifres el CIA del DLC: [shinivapoc-dlc-es-v1.5-godmode9.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.5/shinivapoc-dlc-es-v1.5-godmode9.xdelta) (GodMode9) o [shinivapoc-dlc-es-v1.5-batch.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.5/shinivapoc-dlc-es-v1.5-batch.xdelta) (Batch CIA 3DS Decryptor). Los dos crean el mismo CIA del contenido descargable USA ya traducido. Se usa **junto con** el parche del juego base (opción 1 o 2). Instrucciones en [Contenido descargable (DLC)](#contenido-descargable-dlc).
 
-SHA-256 de los XDELTA del DLC: GodMode9 `03cbd9bd83d16e070273c1124367f17e04c741ba355d682f59eb3ca55cbbd0a3`; Batch CIA 3DS Decryptor `691d3ad364e511ff53e5204fc377d7cff2aa756650d1fd05a26a1404c9f1f065`.
+SHA-256 de los XDELTA del DLC: GodMode9 `af3bb223507adc95470b6845003427e1860bed188599f4c6c006033ecce9142b`; Batch CIA 3DS Decryptor `4f347cc89048a836d9726d3f8c4ebb72698fcba77ecf848d5f91bc4fe2f5401a`.
 
-SHA-256 del ZIP: `34eb03de76407fe7035476ddac51fcf3b1eff3429461234ba8e72a0088955131`.
+SHA-256 del ZIP: `ea609a1357bd6843020dc1f6f69aa3598a742877c224493ac50abe79c396e5db`.
 
-SHA-256 del XDELTA: `0949c47c5f525fe2b32d536f2959a9de29bf5e1e5a1f1db7c80e259bb66ececc`.
+SHA-256 del XDELTA: `c2deea08c04147c673134997ca8241ab8f2a951d534715224ee08e4f8295f32b`.
 
 ## Versión necesaria
 
@@ -92,7 +94,7 @@ Para LayeredFS, ambas partes, `romfs` y `code.ips`, son necesarias. Retira prime
 2. Aplica el `.xdelta` sobre esa ROM limpia con [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) o con:
 
 ```sh
-xdelta3 -d -s "Shin Megami Tensei IV - Apocalypse (USA).3ds" shinivapoc-rom-es-v1.4.xdelta "Shin Megami Tensei IV - Apocalypse (ES).3ds"
+xdelta3 -d -s "Shin Megami Tensei IV - Apocalypse (USA).3ds" shinivapoc-rom-es-v1.5.xdelta "Shin Megami Tensei IV - Apocalypse (ES).3ds"
 ```
 
 3. La ROM resultante ocupa **2.147.483.648 bytes** y su SHA-256 debe ser `28eb7999545d2986cd300fb6383d4a434c1dcde37617ed7a8ac91f42ef32d327`.
@@ -146,10 +148,10 @@ Azahar no puede instalar un CIA cifrado sin las claves de tu consola: también p
 1. Aplica el parche que corresponda (GodMode9 o Batch) al CIA descifrado con [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) o con:
 
 ```sh
-xdelta3 -d -s "Shin Megami Tensei IV Apocalypse DLC (USA).cia" shinivapoc-dlc-es-v1.3-godmode9.xdelta "Shin Megami Tensei IV Apocalypse DLC (ES).cia"
+xdelta3 -d -s "Shin Megami Tensei IV Apocalypse DLC (USA).cia" shinivapoc-dlc-es-v1.5-godmode9.xdelta "Shin Megami Tensei IV Apocalypse DLC (ES).cia"
 ```
 
-2. Con cualquiera de los dos, el CIA resultante ocupa **61.107.968 bytes**; MD5 `c811390150c283e195fbd56612d076a3`, SHA-256 `347978f8a59e6e1cf626788d1ad6bece94b024f40130e06d7442eff215b3ea54`.
+2. Con cualquiera de los dos, el CIA resultante ocupa **61.107.968 bytes**; MD5 `c66602ac6525fd83469d2c940d240c59`, SHA-256 `d9cfb9ac7f7bd3b6f40be89ea8be707d37f1deebebd42100f7855e8754566624`.
 3. **Consola:** cópialo a la SD e instálalo con [FBI](https://github.com/Steveice10/FBI); si tenías otra versión del DLC instalada, la sustituye. Luma3DS acepta CIA modificados.
 4. **Azahar:** **File → Install CIA…** y elige el CIA traducido.
 5. Inicia el juego con el parche del juego base. Al arrancar sale «Cargando contenido adicional» y el DLC queda disponible en la partida.
@@ -162,7 +164,7 @@ El menú **Contenido adic.** de la pantalla de título es la tienda de la eShop:
 - El CIA se reconstruye con hashes de TMD y NCCH correctos; sin cambios, la reconstrucción da un CIA idéntico al original. Cada archivo traducido se ha releído desde el CIA final, y el XDELTA se ha reaplicado y comparado byte a byte.
 - En **Azahar 2126.0**: el CIA se instala, el juego carga el contenido adicional sin errores y, en un estado guardado en la pantalla de título, la memoria contiene los datos traducidos de 96 archivos del DLC (misiones, objetos, datos de misión) y no los originales.
 - El CIA descifrado de referencia se ha obtenido con una herramienta propia y las claves de una consola, imitando a GodMode9. Sus 33 contenidos y su TMD coinciden byte a byte con un CIA descifrado anteriormente; el MD5 de la salida de GodMode9 no se ha comprobado en consola.
-- El parche para Batch CIA 3DS Decryptor se ha probado con los programas de la propia herramienta (v1.0.6.3): con varias ejecuciones, cada una con su ticket aleatorio, y con el CIA exacto de un usuario, todas dan el mismo CIA traducido que la opción de GodMode9.
+- El parche v1.3 para Batch CIA 3DS Decryptor se ha probado con los programas de la propia herramienta (v1.0.6.3): con varias ejecuciones, cada una con su ticket aleatorio, y con el CIA exacto de un usuario, todas dan el mismo CIA traducido que la opción de GodMode9. El de la 1.5 se ha generado combinando ese parche con el cambio de la 1.3 a la 1.5 y se ha comprobado sobre una reconstrucción de las partes que lee de un CIA de Batch, no con una ejecución nueva de la herramienta.
 - **No se ha visto el texto del DLC en pantalla**: hace falta avanzar en la historia, y no se ha jugado hasta ahí. Tampoco se ha probado en consola física.
 - El vídeo del DLC se ha recomprimido como los de la 1.0 (audio PCM con muestras idénticas). Su cartel final dura unos 2,4 segundos y el subtítulo tapa los créditos ficticios de la parte inferior.
 
