@@ -8,6 +8,12 @@ La primera opción es el parche **LayeredFS**; también hay un **XDELTA** altern
 
 ## Estado
 
+**1.7 · Ajustes de fichas en revisión**
+
+Ocho perfiles de dioses y demonios recuperan los dos párrafos del original. En 20 entradas de la Base de datos de Cazadores se han redistribuido las líneas para dejar sitio al nombre del protagonista.
+
+En Azahar se han comprobado el arranque y la carga de una partida en Kinshicho. Los cambios se han verificado en los archivos. Falta confirmar en pantalla las fichas al conseguir Excalibur. Si encuentras texto cortado, indica el nombre de la ficha y el menú, la versión y la plataforma.
+
 Versión **1.6**: **traduce la interfaz gráfica del combate.** Los comandos (Habilidad, Objeto, Hablar, Invocar, Fusión, Huir, Pasar), «TU TURNO» y «TURNO ENEMIGO», los sellos de quién ataca, «¡Débil!», «¡Crítico!», «¡Fallo!», «¡Bloqueo!», «¡Sonrisa!», «Aliado», «Invitado», «Vacío», «Horda», el medidor de apoyo y la pantalla de resultados («Fin del combate», «Obtenido»…) estaban dibujados en texturas y seguían en inglés; ahora están en castellano con el tamaño, el color y el contorno originales. También se traducen los avisos de botones de la pantalla inferior (Atrás, Ocultar, Rápido, Avanzar…). En una escena de vídeo quedaba sin cubrir el subtítulo inglés «Come, Masakado.»; ahora dice «Ven, Masakado.». Se tapan otros tres restos de subtítulos ingleses en vídeos («Nanashi!» y el final de «You were supposed to be…» en dos escenas) y se corrige la ayuda de Huir, donde el porcentaje se pintaba encima del texto. Hay que volver a descargar el parche del juego base (LayeredFS o XDELTA). El DLC no cambia: sirve el de la 1.5.
 
 Versión **1.5**: **corrige las letras que desaparecían en barras, misiones y listas.** En la barra del compañero, la de información, los títulos y tareas de misión, las listas de personajes y los nombres resaltados en los diálogos, cada tilde, ñ, ¡ o ¿ se comía la letra siguiente («¡No me creo…» salía «o me creo…»): esas pantallas leían el carácter como el primer byte de uno japonés. Ahora usan códigos que se leen bien en todas las pantallas, con el mismo dibujo. También se pulen frases demasiado literales y se unen 264 palabras que quedaban solas en una línea, como en el discurso de Masakado de la ruta de la paz. Hay que volver a descargar el parche del juego base (LayeredFS o XDELTA) y, si usas el DLC, también el del DLC.
@@ -45,20 +51,30 @@ Se conservan logotipos, rótulos grandes y algunas cartelas ambientales en su id
 
 La traducción y la revisión editorial se han realizado con asistencia de modelos; no se atribuye una revisión humana independiente.
 
+## Preguntas sobre el juego base
+
+**¿La traducción se interrumpe en algún capítulo?** La traducción abarca el guion extraído de todo el juego base. No hay un capítulo previsto de vuelta al inglés. Quedan algunos gráficos en inglés y falta recorrer una partida completa, así que no podemos garantizar que todas las rutas lleguen al final sin incidencias.
+
+**¿Incluye las voces en japonés?** Se conserva el audio inglés de la edición USA. No se incluyen voces alternativas ni se ha probado la combinación con otros parches de audio.
+
+**¿Puedo importar una partida europea de SMT IV?** No se ha comprobado la transferencia entre regiones. El parche está preparado para Apocalypse USA. Conserva una copia de la partida antes de probar.
+
+**¿Dónde consigo el juego?** Necesitas tu propia copia USA. Comprueba el identificador y, si usas XDELTA, la huella de la tabla de abajo. Los parches no incluyen el juego.
+
 ## Descarga
 
-1. **LayeredFS — primera opción:** [shinivapoc-es-v1.6.zip](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.6/shinivapoc-es-v1.6.zip), para Luma3DS o Azahar.
-2. **XDELTA — alternativa:** [shinivapoc-rom-es-v1.6.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.6/shinivapoc-rom-es-v1.6.xdelta), para crear una ROM `.3ds` ya traducida.
+1. **LayeredFS — primera opción:** [shinivapoc-es-v1.7.zip](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.7/shinivapoc-es-v1.7.zip), para Luma3DS o Azahar.
+2. **XDELTA — alternativa:** [shinivapoc-rom-es-v1.7.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.7/shinivapoc-rom-es-v1.7.xdelta), para crear una ROM `.3ds` ya traducida.
 
 Ambos contienen la misma traducción. Elige uno de los dos métodos.
 
-3. **DLC — opcional, aparte (no cambia en la 1.6, se usa el de la 1.5):** un parche según cómo descifres el CIA del DLC: [shinivapoc-dlc-es-v1.5-godmode9.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.5/shinivapoc-dlc-es-v1.5-godmode9.xdelta) (GodMode9) o [shinivapoc-dlc-es-v1.5-batch.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.5/shinivapoc-dlc-es-v1.5-batch.xdelta) (Batch CIA 3DS Decryptor). Los dos crean el mismo CIA del contenido descargable USA ya traducido. Se usa **junto con** el parche del juego base (opción 1 o 2). Instrucciones en [Contenido descargable (DLC)](#contenido-descargable-dlc).
+3. **DLC — opcional, aparte (no cambia en la 1.7, se usa el de la 1.5):** un parche según cómo descifres el CIA del DLC: [shinivapoc-dlc-es-v1.5-godmode9.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.5/shinivapoc-dlc-es-v1.5-godmode9.xdelta) (GodMode9) o [shinivapoc-dlc-es-v1.5-batch.xdelta](https://github.com/johanderohan/shin-megami-tensei-iv-apocalypse-traduccion-es/releases/download/v1.5/shinivapoc-dlc-es-v1.5-batch.xdelta) (Batch CIA 3DS Decryptor). Los dos crean el mismo CIA del contenido descargable USA ya traducido. Se usa **junto con** el parche del juego base (opción 1 o 2). Instrucciones en [Contenido descargable (DLC)](#contenido-descargable-dlc).
 
 SHA-256 de los XDELTA del DLC: GodMode9 `af3bb223507adc95470b6845003427e1860bed188599f4c6c006033ecce9142b`; Batch CIA 3DS Decryptor `4f347cc89048a836d9726d3f8c4ebb72698fcba77ecf848d5f91bc4fe2f5401a`.
 
-SHA-256 del ZIP: `3ecfd69e1d1532861e87950cc144a5ce28aa0c63e316f5b1fbde0511fd88129d`.
+SHA-256 del ZIP: `39258f8aee9ec89a581e7a8037237d314987b34fdb48a094e93ffe95604aae85`.
 
-SHA-256 del XDELTA: `438f122cac9fa3992962e49d99495f9b2048368290d38d6d629f53a9cc847f78`.
+SHA-256 del XDELTA: `73150e165e58bcc43caf284a2e0c0258f718a01eb174a98cadd46a7824742803`.
 
 ## Versión necesaria
 
@@ -96,10 +112,10 @@ Para LayeredFS, ambas partes, `romfs` y `code.ips`, son necesarias. Retira prime
 2. Aplica el `.xdelta` sobre esa ROM limpia con [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) o con:
 
 ```sh
-xdelta3 -d -s "Shin Megami Tensei IV - Apocalypse (USA).3ds" shinivapoc-rom-es-v1.6.xdelta "Shin Megami Tensei IV - Apocalypse (ES).3ds"
+xdelta3 -d -s "Shin Megami Tensei IV - Apocalypse (USA).3ds" shinivapoc-rom-es-v1.7.xdelta "Shin Megami Tensei IV - Apocalypse (ES).3ds"
 ```
 
-3. La ROM resultante ocupa **2.147.483.648 bytes** y su SHA-256 debe ser `4498f004d2cc43e56310872872c90ab6ffb7046cb8b7e0f1315f27382484e012`.
+3. La ROM resultante ocupa **2.147.483.648 bytes** y su SHA-256 debe ser `4731f105d77fad8dde1012d38c1552af18ac8c15c5fcdf4df04ea560bf34c87b`.
 4. Abre el resultado en Azahar con la carpeta de mods del juego vacía. La traducción ya está integrada: no añadas el ZIP ni un `code.ips` externo.
 
 El XDELTA se ha reaplicado a la ROM original y se ha comparado byte a byte con la imagen reconstruida. Se ha probado su arranque, introducción y retorno al diálogo sin LayeredFS. Se mantienen los límites de revisión de partida y hardware indicados arriba.
